@@ -1,0 +1,4 @@
+data_root: data/raw
+folds: 5
+seed: 0
+confidence_levels: [0.5, 0.7, 0.9]   # auto-fill a field only when the model is at least this confident
