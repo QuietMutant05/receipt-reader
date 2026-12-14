@@ -1,0 +1,102 @@
+{
+  "data": {
+    "receipts": 626,
+    "folds": 5
+  },
+  "per_field": {
+    "company": {
+      "receipts": 626,
+      "rules_exact": 0.8355,
+      "model_exact": 0.9073,
+      "model_exact_fold_std": 0.0121,
+      "model_similarity_mean": 0.9738,
+      "ocr_line_ceiling": 0.9153
+    },
+    "date": {
+      "receipts": 626,
+      "rules_exact": 0.8898,
+      "model_exact": 0.9633,
+      "model_exact_fold_std": 0.0201,
+      "model_similarity_mean": 0.9821
+    },
+    "address": {
+      "receipts": 625,
+      "rules_exact": 0.4976,
+      "model_exact": 0.7392,
+      "model_exact_fold_std": 0.0274,
+      "model_similarity_mean": 0.9812,
+      "ocr_line_ceiling": 0.7664
+    },
+    "total": {
+      "receipts": 625,
+      "rules_exact": 0.4736,
+      "model_exact": 0.9232,
+      "model_exact_fold_std": 0.0272,
+      "model_similarity_mean": 0.9411
+    }
+  },
+  "all_four_fields_correct": {
+    "rules": 0.2268,
+    "model": 0.6278
+  },
+  "auto_fill_policy": [
+    {
+      "confidence_at_least": 0.5,
+      "fields_auto_filled": 0.9688,
+      "accuracy_of_auto_filled": 0.8981
+    },
+    {
+      "confidence_at_least": 0.7,
+      "fields_auto_filled": 0.9456,
+      "accuracy_of_auto_filled": 0.8994
+    },
+    {
+      "confidence_at_least": 0.9,
+      "fields_auto_filled": 0.9013,
+      "accuracy_of_auto_filled": 0.9024
+    }
+  ],
+  "top_features": {
+    "company": {
+      "w_rel": 547,
+      "x_rel": 528,
+      "n_chars": 456,
+      "y_rel": 448,
+      "idx_rel": 362,
+      "first_postcode_dist": 356,
+      "digits": 287,
+      "idx": 228
+    },
+    "date": {
+      "y_rel": 1346,
+      "idx_rel": 1318,
+      "n_cands": 338,
+      "count_same": 217,
+      "nth": 182,
+      "plausible": 148,
+      "has_time": 136,
+      "year4": 130
+    },
+    "address": {
+      "x_rel": 454,
+      "first_postcode_dist": 373,
+      "y_rel": 371,
+      "w_rel": 354,
+      "idx_rel": 337,
+      "n_chars": 334,
+      "digits": 307,
+      "idx": 200
+    },
+    "total": {
+      "frac_of_max": 714,
+      "value_log": 491,
+      "x_rel": 478,
+      "y_rel": 443,
+      "idx_rel": 442,
+      "n_cands": 341,
+      "count_same": 332,
+      "rank_desc": 283
+    }
+  },
+  "runtime_seconds": 406.3
+}
